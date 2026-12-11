@@ -325,3 +325,5 @@ checked_at,day_of_week,hour,facility,status,last_count,percent_full,capacity,upd
 2026-12-09T23:59:29-08:00,Wednesday,23,ACSR - Fitness Center,Open,35,28,125,12/09/2026 02:21 PM,2026-12-09T14:21:47.42
 2026-12-10T17:18:30-08:00,Thursday,17,AOERC - Fitness Center,Open,54,36,150,12/10/2026 03:19 PM,2026-12-10T15:19:17.413
 2026-12-10T17:18:30-08:00,Thursday,17,ACSR - Fitness Center,Open,77,62,125,12/10/2026 04:42 PM,2026-12-10T16:42:11.057
+2026-12-11T08:45:45-08:00,Friday,8,AOERC - Fitness Center,Open,38,25,150,12/11/2026 06:51 AM,2026-12-11T06:51:34.133
+2026-12-11T08:45:45-08:00,Friday,8,ACSR - Fitness Center,Open,48,38,125,12/11/2026 08:33 AM,2026-12-11T08:33:16.36
