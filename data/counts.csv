@@ -375,3 +375,4 @@ checked_at,day_of_week,hour,facility,status,last_count,percent_full,capacity,upd
 2026-12-30T04:06:08-08:00,Wednesday,4,ACSR - Fitness Center,Open,42,34,125,12/29/2026 09:04 PM,2026-12-29T21:04:20.173
 2026-12-30T11:27:33-08:00,Wednesday,11,ACSR - Fitness Center,Open,47,38,125,12/30/2026 08:53 AM,2026-12-30T08:53:23.17
 2026-12-30T16:34:29-08:00,Wednesday,16,ACSR - Fitness Center,Open,98,78,125,12/30/2026 04:32 PM,2026-12-30T16:32:17.03
+2026-12-30T23:21:14-08:00,Wednesday,23,ACSR - Fitness Center,Open,92,74,125,12/30/2026 05:00 PM,2026-12-30T17:00:20.623
